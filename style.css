@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: #fff;
+    letter-spacing: 2px;
+}
+
+.toolbar {
+    background: #222;
+    padding: 10px;
+    text-align: center;
+    overflow-x: auto;
+}
+
+.toolbar button {
+    padding: 8px 12px;
+    margin: 5px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    background: linear-gradient(45deg, #ff512f, #dd2476);
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.toolbar button:hover {
+    transform: scale(1.1);
+}
+
+.container {
+    display: flex;
+    height: 75vh;
+}
+
+textarea {
+    width: 50%;
+    padding: 20px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    resize: none;
+    background: #f9f9f9;
+}
+
+.preview {
+    width: 50%;
+    padding: 20px;
+    background: #ffffff;
+    overflow-y: auto;
+}
+
+/* Preview Styles */
+.preview h1 { color: #e91e63; }
+.preview h2 { color: #3f51b5; }
+.preview strong { color: #ff5722; }
+.preview em { color: #009688; }
+.preview u { color: #795548; }
+.preview del { color: gray; }
+.preview code { 
+    background: #222; 
+    color: #00ffcc; 
+    padding: 4px 8px; 
+    border-radius: 5px;
+}
+.preview blockquote {
+    border-left: 5px solid #ff5722;
+    padding-left: 10px;
+    color: #555;
+    font-style: italic;
+}
+.preview mark {
+    background: yellow;
+}
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #111;
+    color: white;
+}

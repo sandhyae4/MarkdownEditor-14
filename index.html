@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Advanced Markdown Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>✨ Advanced Markdown Editor</h1>
+</header>
+
+<div class="toolbar">
+    <button onclick="addMarkdown('**bold text**')">Bold</button>
+    <button onclick="addMarkdown('*italic text*')">Italic</button>
+    <button onclick="addMarkdown('__underline__')">Underline</button>
+    <button onclick="addMarkdown('~~strikethrough~~')">Strike</button>
+    <button onclick="addMarkdown('`code`')">Code</button>
+    <button onclick="addMarkdown('> blockquote')">Quote</button>
+    <button onclick="addMarkdown('- List item')">Unordered List</button>
+    <button onclick="addMarkdown('1. List item')">Ordered List</button>
+    <button onclick="addMarkdown('{red}Colored Text{/red}')">Red Text</button>
+    <button onclick="addMarkdown('==highlight text==')">Highlight</button>
+    <button onclick="downloadFile()">Download</button>
+    <button onclick="clearText()">Clear</button>
+</div>
+
+<div class="container">
+    <textarea id="editor" placeholder="Write advanced markdown here..."></textarea>
+    <div class="preview" id="preview"></div>
+</div>
+
+<footer>
+    🚀 Stylish Markdown Project
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
